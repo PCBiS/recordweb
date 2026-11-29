@@ -1,8 +1,8 @@
-# recordWEB v1.3.2b Docker
+# recordWEB v1.3.2c Docker
 
-recordWEB v1.3.2b를 Linux Headless 모드로 실행하는 컨테이너 이미지입니다. 치지직·씨미 라이브를 녹화합니다.
+recordWEB v1.3.2c를 Linux Headless 모드로 실행하는 컨테이너 이미지입니다. 치지직·씨미 라이브를 녹화합니다.
 
-원본 배포 ZIP(`upstream/recordWEB_v1.3.2b.zip`)을 그대로 풀어 넣고, 컨테이너에서 접속하는 데 필요한 패치와 최소한의 보안 패치만 적용했습니다. 기능은 원본과 같습니다. 사용법은 ZIP 안의 `README.md`를 보세요.
+원본 배포 ZIP(`upstream/recordWEB_v1.3.2c.zip`)을 그대로 풀어 넣고, 컨테이너에서 접속하는 데 필요한 패치와 최소한의 보안 패치만 적용했습니다. 기능은 원본과 같습니다. 사용법은 ZIP 안의 `README.md`를 보세요.
 
 ## 원본과 다른 점
 
@@ -119,7 +119,7 @@ v1.3.0 이미지에 있던 다른 4번 패치(씨미 요청이 인증서 검증�
 ## 직접 빌드
 
 ```sh
-docker build -t recordweb:1.3.2b .
+docker build -t recordweb:1.3.2c .
 ```
 
 빌드는 ZIP의 SHA-256과 패치 대상 파일의 SHA-256을 확인합니다. 다른 ZIP으로 바꾸면 빌드가 실패합니다.

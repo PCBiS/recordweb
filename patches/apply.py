@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""recordWEB v1.3.2b 원본에 컨테이너용 패치를 적용한다.
+"""recordWEB v1.3.2c 원본에 컨테이너용 패치를 적용한다.
 
 사용법: apply.py <원본을 푼 폴더>
 
